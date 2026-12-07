@@ -1,8 +1,8 @@
 class MangodiskCli < Formula
   desc "Safety-first disk cleanup command-line tool"
   homepage "https://mangodisk.app/"
-  url "https://github.com/harry0703/MangoDisk/releases/download/v2.1.2/MangoDisk-2.1.2-macos-cli.tar.gz"
-  sha256 "696380deafd264cb0673e41606643f8b424fad3e136bbb54bfbc0684619f6772"
+  url "https://github.com/harry0703/MangoDisk/releases/download/v3.0.0/MangoDisk-3.0.0-macos-cli.tar.gz"
+  sha256 "76e7b5e13f666cb6c89ca64435984b7454d237762b945d2e44308c5cad0c76ed"
   license "GPL-3.0-only"
 
   depends_on :macos
